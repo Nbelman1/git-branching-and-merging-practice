@@ -1,0 +1,19 @@
+{
+  "name": "git-branching-and-merging-practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "new-feature.js",
+  "scripts": {
+    "dev": "node new-feature.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nbelman1/git-branching-and-merging-practice.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Nbelman1/git-branching-and-merging-practice/issues"
+  },
+  "homepage": "https://github.com/Nbelman1/git-branching-and-merging-practice#readme"
+}
